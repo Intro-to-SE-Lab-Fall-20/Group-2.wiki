@@ -91,6 +91,9 @@ As an end user, I want to be able to forward my emails.
   
 **User Story 4:**  
 As an end user, I want to be able to logout of my account.  
+**Priority: High**  
+**Risk: Medium**  
+**Story Points: 4**  
 **Acceptance Criteria:**  
 * Ability to login to account.  
 * Ability to logout of account.  
@@ -102,6 +105,9 @@ As an end user, I want to be able to logout of my account.
   
 **User Story 5:**  
 As an end user, I want to be able to search through my emails.  
+**Priority: MEDIUM**  
+**Risk: Medium**  
+**Story Points: 3**  
 **Acceptance Criteria:**  
 * Ability to search through my emails by:  
   * Name  
