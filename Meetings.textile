@@ -25,6 +25,8 @@ Items accomplished today Readme.md First SRS draft
 
 
 
+***
+
 
 
 
@@ -53,3 +55,5 @@ Sheldon Wrote the User Story for our User Stories wiki page and committed it.
 We collectively revised the SRS document to reflect the information provided by our TA that clarified some issues we had before lab on Wednesday. 
 
 After these tasks were finished, we agreed to meet again the following Monday, and ended the meeting.
+
+***
