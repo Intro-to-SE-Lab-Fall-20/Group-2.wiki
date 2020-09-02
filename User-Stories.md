@@ -10,7 +10,8 @@ As an end user, I want to be able to make a unique account and be able to login 
   * Username  
   * Password  
   * E-mail  
-* Ability to click make/login to access account.
+* Ability to click make/login to access account.  
+  
 **Acceptance Testing:**  
 * Register account by inputting information.  
 * Click login or register account.  
@@ -18,13 +19,14 @@ As an end user, I want to be able to make a unique account and be able to login 
   
   
 **User Story 2:**  
-As an end user, I want to be able check my mail.
+As an end user, I want to be able check my mail.  
 **Priority: High**  
 **Risk: High**  
 **Story Points: 4**  
 **Acceptance Criteria:**  
 * Ability to make view a list of my mail.  
 * Ability to look at my individual emails.  
+  
 **Acceptance Testing:**  
 * Login or make an account.  
 * Scroll through mail list.  
@@ -33,18 +35,20 @@ As an end user, I want to be able check my mail.
   
   
 **User Story 3:**  
-As an end user, I want to be able send mail.
+As an end user, I want to be able send mail.  
 **Priority: High**  
 **Risk: High**  
 **Story Points: 4**  
-**Sub Story 1:**
+**Sub Story 1:**  
 As an end user, I want to be able to send text through email.  
 **Acceptance Criteria:**  
+  
 * Ability to create an email starting off with a blank one.  
 * Ability to type who it is to.  
 * Ability to add a subject.  
 * Ability to type my message into a larger text box.  
 * Ability to send the email.  
+  
 **Acceptance Testing:**  
 * Click the New Message box.  
 * Type who it is to and the subject in labelled textboxes.  
@@ -60,6 +64,7 @@ As an end user, I want to be able to send attachments through email.
 * Ability to add a subject.  
 * Ability to click the Attachment button.  
 * Ability to select what file is going to be sent.  
+  
 **Acceptance Testing:**  
 * Click the New Message box.  
 * Type who it is to and the subject in labelled textboxes.  
@@ -68,7 +73,7 @@ As an end user, I want to be able to send attachments through email.
 * Click send.  
   
   
-**Sub Story 3:**
+**Sub Story 3:**  
 As an end user, I want to be able to forward my emails.  
 **Acceptance Criteria:**  
 * Ability to click the Forward button.   
@@ -76,8 +81,20 @@ As an end user, I want to be able to forward my emails.
 * Ability to add a subject or use existing subject.  
 * Ability to add a message to the forwarded email.  
 * Ability to forward the email.  
+  
 **Acceptance Testing:**  
 * Click the Forward button.  
 * Type who it is to and determine subject.  
 * Type the message with the forwarded email.  
 * Click send.  
+  
+  
+**User Story 4:**  
+As an end user, I want to be able to logout of my account.  
+**Acceptance Criteria:**  
+* Ability to login to account.  
+* Ability to logout of account.  
+  
+**Acceptance Testing:**  
+* Login to accessible account.  
+* Click logout.
