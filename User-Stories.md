@@ -104,9 +104,9 @@ As an end user, I want to be able to logout of my account.
 As an end user, I want to be able to search through my emails.  
 **Acceptance Criteria:**  
 * Ability to search through my emails by:  
-* * Name  
-* * Data  
-* * Subject  
+  * Name  
+  * Data  
+  * Subject  
 * Ability to scroll through filtered emails.  
 * Ability to close the search.  
   
