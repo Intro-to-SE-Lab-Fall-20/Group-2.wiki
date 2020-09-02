@@ -1,5 +1,5 @@
 Intro to Software Engineering Group 2 Meeting Minutes:
-
+8/31/2020
 Attendees: Sheldon Waid, Braedon Kimball, Elliot Ware, Eli Hartnett
 
 Topics of discussion:
@@ -15,3 +15,28 @@ Stuff on github Pull requests Assign pull requests to each member of the group (
 Action items for the next meeting: Meet again right after lab at 2:30 Finish the SRS document Finish Pull requests Finish User Stories Ask about commits on pull requests.
 
 Items accomplished today Readme.md First SRS draft
+
+
+
+
+
+
+Date: 9/2/2020
+Attendees: Elliot Ware, Eli Hartnett, Braedon Kimball, Sheldon Waid
+Topic: Finish Sprint 01
+
+Opened Meeting with discussion of remaining requirements for sprint 01:
+Pull Requests
+User Stories
+Finishing SRS document
+Commits with reference numbers to issues
+
+I created an issue and then had Sheldon fix that issue and reference the issue number in the commit.
+
+We created a pull request and had each member comment on it, then we merged it.
+I (Braedon) added the User Stories wiki page.
+Sheldon Wrote the User Story for our User Stories wiki page and committed it.
+
+We collectively revised the SRS document to reflect the information provided by our TA that clarified some issues we had before lab on Wednesday. 
+
+After these tasks were finished, we agreed to meet again the following Monday, and ended the meeting.
