@@ -21,6 +21,19 @@ Items accomplished today Readme.md First SRS draft
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 Date: 9/2/2020
 Attendees: Elliot Ware, Eli Hartnett, Braedon Kimball, Sheldon Waid
 Topic: Finish Sprint 01
