@@ -26,6 +26,58 @@ As an end user, I want to be able check my mail.
 * Ability to make view a list of my mail.  
 * Ability to look at my individual emails.  
 **Acceptance Testing:**  
-* Register account by inputting information.  
-* Click login or register account.  
-* Account is accessible only after making or logging into.  
+* Login or make an account.  
+* Scroll through mail list.  
+* Click individual mail to make sure they open.  
+* Log out of account.  
+  
+  
+**User Story 3:**  
+As an end user, I want to be able send mail.
+**Priority: High**  
+**Risk: High**  
+**Story Points: 4**  
+**Sub Story 1:**
+As an end user, I want to be able to send text through email.  
+**Acceptance Criteria:**  
+* Ability to create an email starting off with a blank one.  
+* Ability to type who it is to.  
+* Ability to add a subject.  
+* Ability to type my message into a larger text box.  
+* Ability to send the email.  
+**Acceptance Testing:**  
+* Click the New Message box.  
+* Type who it is to and the subject in labelled textboxes.  
+* Type the message into the big textbox.  
+* Click send.  
+  
+  
+**Sub Story 2:**  
+As an end user, I want to be able to send attachments through email.  
+**Acceptance Criteria:**  
+* Ability to create an email starting off with a blank one.  
+* Ability to type who it is to.  
+* Ability to add a subject.  
+* Ability to click the Attachment button.  
+* Ability to select what file is going to be sent.  
+**Acceptance Testing:**  
+* Click the New Message box.  
+* Type who it is to and the subject in labelled textboxes.  
+* Click the Attachment button.  
+* Locate desired file and click attach.  
+* Click send.  
+  
+  
+**Sub Story 3:**
+As an end user, I want to be able to forward my emails.  
+**Acceptance Criteria:**  
+* Ability to click the Forward button.   
+* Ability to type who it is to.  
+* Ability to add a subject or use existing subject.  
+* Ability to add a message to the forwarded email.  
+* Ability to forward the email.  
+**Acceptance Testing:**  
+* Click the Forward button.  
+* Type who it is to and determine subject.  
+* Type the message with the forwarded email.  
+* Click send.  
