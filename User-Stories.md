@@ -97,4 +97,21 @@ As an end user, I want to be able to logout of my account.
   
 **Acceptance Testing:**  
 * Login to accessible account.  
-* Click logout.
+* Click logout.  
+  
+  
+**User Story 5:**  
+As an end user, I want to be able to search through my emails.  
+**Acceptance Criteria:**  
+* Ability to search through my emails by:  
+* * Name  
+* * Data  
+* * Subject  
+* Ability to scroll through filtered emails.  
+* Ability to close the search.  
+  
+**Acceptance Testing:**  
+* Click the Search button.  
+* Type in the specifications of the search.  
+* Scroll through filtered emails. 
+* Close the search option.  
