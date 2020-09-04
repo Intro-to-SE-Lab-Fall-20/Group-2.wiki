@@ -24,7 +24,7 @@ As an end user, I want to be able check my mail.
 **Risk: High**  
 **Story Points: 4**  
 **Acceptance Criteria:**  
-* Ability to make view a list of my mail.  
+* Ability to view a list of my mail.  
 * Ability to look at my individual emails.  
   
 **Acceptance Testing:**  
