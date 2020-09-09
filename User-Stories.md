@@ -16,7 +16,7 @@ As an end user, I want to be able to make a unique account and be able to login 
 * Register account by inputting information.  
 * Click login or register account.  
 * Account is accessible only after making or logging into.  
-  
+   
   
 **User Story 2:**  
 As an end user, I want to be able check my mail.  
