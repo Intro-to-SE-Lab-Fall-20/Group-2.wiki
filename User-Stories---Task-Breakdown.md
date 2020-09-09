@@ -27,3 +27,6 @@ As an end user, I want to be able to logout of my account.
 *
 
 **User Story 5:**
+As an end user, I want to be able to search through my emails.
+
+*
