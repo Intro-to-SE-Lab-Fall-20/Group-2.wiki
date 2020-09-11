@@ -24,9 +24,13 @@ As an end user, I want to be able send mail.
 **User Story 4:**
 As an end user, I want to be able to logout of my account.
 
-*
+* Have an html gui that contains a button to logout
+* Return user to login gui (pre requisite)
+* Display logout was successful
 
 **User Story 5:**
 As an end user, I want to be able to search through my emails.
 
-*
+* Have an html gui with text box to give specification on what the user wants to search for
+* Loop each keyword given through search and sorting method to search email subjects for a matching keyword
+* Display all emails with matching keyword in subject line in html gui
