@@ -1,1 +1,1 @@
-![Sequence Diagram](file:///C:/Users/scw12/Desktop/Intro%20to%20SE/GroupProj/SeqDiagram.pdf)
+file:///C:/Users/scw12/Desktop/Intro%20to%20SE/GroupProj/SeqDiagram.pdf
