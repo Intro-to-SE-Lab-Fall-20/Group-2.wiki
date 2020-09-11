@@ -57,3 +57,19 @@ We collectively revised the SRS document to reflect the information provided by 
 After these tasks were finished, we agreed to meet again the following Monday, and ended the meeting.
 
 ***
+
+
+9/11/2020 Intro to SE group 2 meeting.
+Members in attendance: Sheldon Waid, Eli Hartnett, Braedon Kimball
+Meeting length: 40 minutes
+
+The meeting began at 4pm
+Topics of discussion:
+1. Creating a wiki page for the documentation involved in sprint 02.
+2. Choosing a development tool to build our website/backend
+3. Planning for next meeting
+Meeting ended at 4:40pm
+
+
+***
+
