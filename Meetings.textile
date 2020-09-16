@@ -73,3 +73,16 @@ Meeting ended at 4:40pm
 
 ***
 
+Meeting Location: Webex
+Meeting Time: 2:00pm - 3:30pm
+Meeting Date: 9/16/2020
+Meeting attendees: Braedon Kimball, Eli Hartnett, Elliot Ware, Sheldon Waid
+
+
+Meeting began with a general discussion of the current sprint requirements. Then Eli showed us the UI prototype for the email client as well as a tutorial of QTCreator.
+
+We worked on creating a UI prototype (or refining it), then Sheldon created a repository branch for our documentation files. We closed the documentation related issues. 
+
+The meeting concluded at 3:30pm
+
+
