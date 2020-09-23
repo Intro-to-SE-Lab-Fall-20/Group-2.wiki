@@ -86,3 +86,19 @@ We worked on creating a UI prototype (or refining it), then Sheldon created a re
 The meeting concluded at 3:30pm
 
 
+***
+
+Meeting Location: Webex
+Meeting Time: 1:30pm - 5:30pm
+Meeting Date: 9/23/2020
+Meeting Attendees: Braedon Kimball, Eli Hartnett, Elliot Ware, Sheldon Waid
+
+We began the meeting by deciding what aspect of the program required the most immediate work. We decided that linking a button to another form would be best.
+
+Things accomplished:
+1. Eli added some gui forms, worked on backend code, and started a python webserver
+2. Sheldon got the Google API setup 
+3. Braedon Linked a button to event code and began to link other windows to the button function
+4. Elliot did research to figure out how to link the backend code to the GUI events
+
+
