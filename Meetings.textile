@@ -101,4 +101,18 @@ Things accomplished:
 3. Braedon Linked a button to event code and began to link other windows to the button function
 4. Elliot did research to figure out how to link the backend code to the GUI events
 
+***
+
+Meeting Date: 9/30/2020
+Meeting Time: 1:20pm 
+Attendees: Braedon Kimball, Elliot Ware, Eli Hartnett, Sheldon Waid
+
+Topic: Beginning Sprint 03
+Meeting was opened with a review of the grading rubric of Spring 03. 
+Elliot was assigned to review our class diagrams to ensure they match up with our new design (we recently switched to an HTML/Python design)
+Eli was assigned to get TravisCI working
+Sheldon was assigned to check the User Stories 
+Braedon was assigned to keep meeting schedule/minutes
+
+Meeting concluded at 1:35pm
 
