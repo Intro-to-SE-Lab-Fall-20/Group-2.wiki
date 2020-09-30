@@ -58,6 +58,9 @@ As an end user, I want to be able to send text through email.
   
 **Sub Story 2:**  
 As an end user, I want to be able to send attachments through email.  
+**Priority: High**  
+**Risk: High**  
+**Story Points: 4**  
 **Acceptance Criteria:**  
 * Ability to create an email starting off with a blank one.  
 * Ability to type who it is to.  
@@ -75,6 +78,9 @@ As an end user, I want to be able to send attachments through email.
   
 **Sub Story 3:**  
 As an end user, I want to be able to forward my emails.  
+**Priority: High**  
+**Risk: High**  
+**Story Points: 4**  
 **Acceptance Criteria:**  
 * Ability to click the Forward button.   
 * Ability to type who it is to.  
