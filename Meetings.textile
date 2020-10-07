@@ -116,3 +116,18 @@ Braedon was assigned to keep meeting schedule/minutes
 
 Meeting concluded at 1:35pm
 
+
+***
+Meeting Date: 10/7/2020
+Meeting Time: 1:14 - 2:00pm
+Members present: Sheldon Waid, Eli Hartnett, Elliot Ware, Braedon Kimball
+Topic: Continuing towards finishing version 1.0 of email application
+
+Thanks to Sheldon, we were able to have the subject line display the proper message. This closed issue #7
+Braedon was assigned to add a delete email functionality
+Sheldon was assigned to add an attachment button to the ui that will bring up the file browser
+Eli was assigned to get TravisCI checks to work
+Elliot was assigned to reviewing the diagrams 
+
+The meeting ended at 1:48pm
+
