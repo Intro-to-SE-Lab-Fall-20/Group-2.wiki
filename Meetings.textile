@@ -131,3 +131,14 @@ Elliot was assigned to reviewing the diagrams
 
 The meeting ended at 1:48pm
 
+
+***
+Meeting Date: 10/9/2020
+Meeting Time: 4:45 – 5:10pm
+Members present: Eli Hartnett, Elliot Ware, Braedon Kimball
+Topic: Closing issues for demo day
+
+Eli - Travis CI and inbox displaying current emails properly
+Sheldon - add delete button or logout button
+Braedon - search emails in inbox by subject
+Elliot - add create account button on login page
