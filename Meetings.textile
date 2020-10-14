@@ -142,3 +142,20 @@ Eli - Travis CI and inbox displaying current emails properly
 Sheldon - add delete button or logout button
 Braedon - search emails in inbox by subject
 Elliot - add create account button on login page
+
+
+***
+10/14/2020 - 1:15pm
+Attendees: Braedon Kimball, Eli Hartnett
+Post-Demo Scrum
+
+Braedon was assigned to finish the search functionalities 
+Eli mentioned a need to make our inbox loading function more efficient
+Discussed using imap instead of poplib
+Discussed changing the searching for subject to an index instead of a loop
+Sheldon was assigned to the text editing within the composing email
+Eli was assigned to the inbox efficiency issue
+Elliott was assigned to forwarding an email/opening an email’s content
+We’ll have to figure out how to have multiple buttons usable in a single template (because right now it’s the ‘POST’ thing).
+
+Meeting Concluded at 1:30pm
