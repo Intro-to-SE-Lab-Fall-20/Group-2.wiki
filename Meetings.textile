@@ -159,3 +159,13 @@ Elliott was assigned to forwarding an email/opening an email’s content
 We’ll have to figure out how to have multiple buttons usable in a single template (because right now it’s the ‘POST’ thing).
 
 Meeting Concluded at 1:30pm
+
+
+***
+10/23/2020 - 10:00am
+Attendees: Braedon Kimball, Eli Hartnett, Elliot Ware, Sheldon Waid
+Post-Demo Scrum
+
+This past week everyone has sporadically worked on the project with lots of communication through Group Me and Github. In this specific meeting we worked on the test plan document sections 1-5.
+
+Meeting Concluded at 11:00am
